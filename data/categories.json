@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "microfonos",
+    "name": "Micrófonos para Podcast",
+    "short": "Dinámicos, condensador y lavalier",
+    "intro": "Guías técnicas y comparativas reales de micrófonos dinámicos XLR/USB-C, de condensador de diafragma grande y sistemas inalámbricos lavalier según tu sala y timbre de voz.",
+    "order": 1,
+    "color": "amber",
+    "icon": "mic"
+  },
+  {
+    "slug": "interfaces-y-consolas",
+    "name": "Interfaces y Consolas de Audio",
+    "short": "Preamps XLR y mezcladoras multipista",
+    "intro": "Interfaces USB-C, consolas de podcasting como Rodecaster y Zoom PodTrak, medición de ruido EIN, ganancia limpia en dB y enrutamiento mix-minus para entrevistas.",
+    "order": 2,
+    "color": "cyan",
+    "icon": "sliders"
+  },
+  {
+    "slug": "resenas",
+    "name": "Reseñas y Comparativas",
+    "short": "Análisis 1 vs 1 y pruebas reales",
+    "intro": "Análisis a fondo sin estrellas ficticias ni relleno: fichas acústicas verificables, comparativas cara a cara entre modelos populares y veredictos según presupuesto.",
+    "order": 3,
+    "color": "coral",
+    "icon": "scale"
+  },
+  {
+    "slug": "accesorios",
+    "name": "Accesorios y Preamplificadores",
+    "short": "Brazos, preamps in-line y grabadoras",
+    "intro": "Brazos articulados de perfil bajo, preamplificadores in-line Cloudlifter y FetHead, shock mounts, filtros antipop, cables XLR balanceados y grabadoras portátiles.",
+    "order": 4,
+    "color": "indigo",
+    "icon": "wrench"
+  },
+  {
+    "slug": "auriculares-y-monitoreo",
+    "name": "Auriculares y Monitoreo",
+    "short": "Cerrados sin fuga y amplificadores",
+    "intro": "Auriculares cerrados de monitoreo profesional sin filtración hacia el micrófono, cálculo de impedancia en Ohmios y distribuidores de auriculares para varios invitados.",
+    "order": 5,
+    "color": "cyan",
+    "icon": "headphones"
+  },
+  {
+    "slug": "acustica-y-estudio",
+    "name": "Acústica y Estudio en Casa",
+    "short": "Paneles, trampas de graves y RT60",
+    "intro": "Tratamiento acústico medible para habitaciones domésticas: absorción con lana de roca, control de reverberación RT60, reducción de ruido de PC y mobiliario de estudio.",
+    "order": 6,
+    "color": "amber",
+    "icon": "waves"
+  },
+  {
+    "slug": "video-podcast-streaming",
+    "name": "Video Podcast y Live Streaming",
+    "short": "Cámaras 4K, capturadoras y luces",
+    "intro": "Cámaras sin límite de grabación ni sobrecalentamiento, capturadoras HDMI 4K, iluminación COB con softbox, conmutadores ATEM y montaje multicámara en vivo.",
+    "order": 7,
+    "color": "coral",
+    "icon": "video"
+  },
+  {
+    "slug": "configuracion",
+    "name": "Configuración, DAWs y Cadena Vocal",
+    "short": "Audacity, OBS, Reaper y -16 LUFS",
+    "intro": "Configuración paso a paso de Audacity, Reaper, OBS Studio, Riverside y cadenas de procesamiento vocal con ecualización, compresión y normalización a -16 / -14 LUFS.",
+    "order": 8,
+    "color": "indigo",
+    "icon": "cpu"
+  },
+  {
+    "slug": "trucos",
+    "name": "Técnica Vocal y Grabación",
+    "short": "Microfonía, regla 3:1 y claridad",
+    "intro": "Distancia óptima de microfonía, control del efecto de proximidad, prevención de clipping y plosivas, grabaciones multipersona sin cancelación de fase y rescate de audio.",
+    "order": 9,
+    "color": "cyan",
+    "icon": "radio"
+  },
+  {
+    "slug": "guia",
+    "name": "Guías, Producción y Monetización",
+    "short": "Presupuestos, RSS y Spotify",
+    "intro": "Presupuestos completos de estudio por nivel, distribución RSS en Spotify y Apple Podcasts, costes reales de producción, formatos ganadores y estrategias de monetización.",
+    "order": 10,
+    "color": "amber",
+    "icon": "book"
+  }
+]

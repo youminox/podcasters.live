@@ -1,0 +1,2297 @@
+[
+  {
+    "source": "/hola-hablamos/",
+    "destination": "/contacto/",
+    "reason": "Página institucional redirigida 301 a /contacto/"
+  },
+  {
+    "source": "/curiosidades/como-debe-ser-la-voz-en-un-podcast/",
+    "destination": "/trucos/locucion-y-tecnica-vocal-para-podcast/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/curiosidades/como-debe-ser-la-voz-en-un-podcast-2/",
+    "destination": "/trucos/locucion-y-tecnica-vocal-para-podcast/",
+    "reason": "Fusión 301 duplicado técnica vocal/inicio"
+  },
+  {
+    "source": "/curiosidades/como-elegir-un-buen-microfono/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/curiosidades/como-escoger-un-microfono-para-podcast/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Fusión 301 duplicado elección de micrófono"
+  },
+  {
+    "source": "/curiosidades/como-hacer-un-podcast-con-tu-celular/",
+    "destination": "/guia/como-grabar-un-podcast-con-el-celular/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/curiosidades/como-hacer-un-podcast-facil-y-rapido/",
+    "destination": "/guia/como-empezar-un-podcast-desde-cero/",
+    "reason": "Fusión 301 duplicado crear/empezar podcast"
+  },
+  {
+    "source": "/curiosidades/como-puedo-empezar-mi-propio-podcast/",
+    "destination": "/guia/como-empezar-un-podcast-desde-cero/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/curiosidades/como-saber-si-un-microfono-es-de-buena-calidad/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Fusión 301 duplicado elección de micrófono"
+  },
+  {
+    "source": "/curiosidades/como-se-crea-un-podcast/",
+    "destination": "/guia/como-empezar-un-podcast-desde-cero/",
+    "reason": "Fusión 301 duplicado crear/empezar podcast"
+  },
+  {
+    "source": "/curiosidades/como-se-empieza-hablando-en-un-podcast/",
+    "destination": "/trucos/locucion-y-tecnica-vocal-para-podcast/",
+    "reason": "Fusión 301 duplicado técnica vocal/inicio"
+  },
+  {
+    "source": "/curiosidades/como-se-gana-dinero-con-un-podcast/",
+    "destination": "/guia/como-monetizar-un-podcast/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/curiosidades/como-se-hace-un-podcast-de-audio/",
+    "destination": "/guia/como-empezar-un-podcast-desde-cero/",
+    "reason": "Fusión 301 duplicado crear/empezar podcast"
+  },
+  {
+    "source": "/curiosidades/como-se-llama-el-microfono-para-podcast/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Fusión 301 duplicado elección de micrófono"
+  },
+  {
+    "source": "/curiosidades/como-se-llaman-los-microfonos-para-podcast/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Fusión 301 duplicado elección de micrófono"
+  },
+  {
+    "source": "/curiosidades/como-tener-exito-en-un-podcast/",
+    "destination": "/guia/como-empezar-un-podcast-desde-cero/",
+    "reason": "Fusión 301 duplicado crear/empezar podcast"
+  },
+  {
+    "source": "/curiosidades/cual-es-el-mejor-equipo-para-podcast/",
+    "destination": "/guia/equipo-necesario-para-grabar-podcast/",
+    "reason": "Fusión 301 duplicado equipamiento básico de podcast"
+  },
+  {
+    "source": "/curiosidades/cual-es-el-mejor-microfono-para-podcast/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Fusión 301 duplicado elección de micrófono"
+  },
+  {
+    "source": "/curiosidades/cual-es-la-mejor-plataforma-de-podcast/",
+    "destination": "/guia/mejores-plataformas-hosting-podcast/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/curiosidades/cual-es-la-mejor-plataforma-para-grabar-un-podcast/",
+    "destination": "/configuracion/mejores-plataformas-grabar-podcast-remoto/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/curiosidades/cuales-son-los-3-tipos-de-microfonos/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Fusión 301 duplicado elección de micrófono"
+  },
+  {
+    "source": "/curiosidades/cuantas-camaras-se-necesita-para-un-podcast/",
+    "destination": "/video-podcast-streaming/cuantas-camaras-necesita-un-video-podcast/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/curiosidades/por-que-se-usan-audifonos-en-los-podcast/",
+    "destination": "/auriculares-y-monitoreo/por-que-usar-auriculares-cerrados-en-podcast/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/curiosidades/que-aparatos-se-necesitan-para-un-podcast/",
+    "destination": "/guia/equipo-necesario-para-grabar-podcast/",
+    "reason": "Fusión 301 duplicado equipamiento básico de podcast"
+  },
+  {
+    "source": "/curiosidades/que-app-se-usa-para-grabar-un-podcast/",
+    "destination": "/curiosidades/que-software-se-necesita-para-hacer-un-podcast/",
+    "reason": "Fusión 301 hacia guía software indexada (56 imp.)"
+  },
+  {
+    "source": "/curiosidades/que-frecuencia-debe-tener-un-buen-microfono/",
+    "destination": "/microfonos/respuesta-de-frecuencia-ideal-microfono-voz/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/curiosidades/que-equipo-necesito-para-grabar-un-podcast/",
+    "destination": "/guia/equipo-necesario-para-grabar-podcast/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/curiosidades/donde-realizar-un-podcast-gratis/",
+    "destination": "/guia/mejores-plataformas-hosting-podcast/",
+    "reason": "Fusión 301 duplicado plataformas/hosting gratis"
+  },
+  {
+    "source": "/curiosidades/donde-puedo-hacer-un-podcast-gratis/",
+    "destination": "/guia/mejores-plataformas-hosting-podcast/",
+    "reason": "Fusión 301 duplicado plataformas/hosting gratis"
+  },
+  {
+    "source": "/curiosidades/donde-hacer-podcast-y-ganar-dinero/",
+    "destination": "/guia/como-monetizar-un-podcast/",
+    "reason": "Fusión 301 duplicado monetización"
+  },
+  {
+    "source": "/curiosidades/que-equipo-se-necesita-para-hacer-un-podcast/",
+    "destination": "/guia/equipo-necesario-para-grabar-podcast/",
+    "reason": "Fusión 301 duplicado equipamiento básico de podcast"
+  },
+  {
+    "source": "/curiosidades/que-es-mejor-un-microfono-inalambrico-o-con-cable/",
+    "destination": "/microfonos/microfono-inalambrico-vs-cable-xlr-podcast/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/curiosidades/que-fijarse-al-comprar-un-microfono/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Fusión 301 duplicado elección de micrófono"
+  },
+  {
+    "source": "/curiosidades/que-comprar-para-hacer-podcast/",
+    "destination": "/guia/equipo-necesario-para-grabar-podcast/",
+    "reason": "Fusión 301 duplicado equipamiento básico de podcast"
+  },
+  {
+    "source": "/curiosidades/que-se-usa-para-grabar-un-podcast/",
+    "destination": "/guia/equipo-necesario-para-grabar-podcast/",
+    "reason": "Fusión 301 duplicado equipamiento básico de podcast"
+  },
+  {
+    "source": "/curiosidades/que-marca-de-microfono-es-bueno/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Fusión 301 duplicado elección de micrófono"
+  },
+  {
+    "source": "/curiosidades/que-debo-tener-para-grabar-podcast/",
+    "destination": "/guia/equipo-necesario-para-grabar-podcast/",
+    "reason": "Fusión 301 duplicado equipamiento básico de podcast"
+  },
+  {
+    "source": "/curiosidades/donde-se-puede-grabar-un-podcast/",
+    "destination": "/curiosidades/donde-puedo-grabar-un-podcast/",
+    "reason": "Fusión 301 hacia URL indexada pos. 5.3"
+  },
+  {
+    "source": "/curiosidades/que-se-dice-al-iniciar-un-podcast/",
+    "destination": "/trucos/locucion-y-tecnica-vocal-para-podcast/",
+    "reason": "Fusión 301 duplicado técnica vocal/inicio"
+  },
+  {
+    "source": "/curiosidades/que-aplicacion-se-usa-para-hacer-un-podcast/",
+    "destination": "/curiosidades/que-software-se-necesita-para-hacer-un-podcast/",
+    "reason": "Fusión 301 hacia guía software indexada (56 imp.)"
+  },
+  {
+    "source": "/curiosidades/que-microfono-usan-los-profesionales/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Fusión 301 duplicado elección de micrófono"
+  },
+  {
+    "source": "/curiosidades/que-microfono-es-bueno-para-podcast/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Fusión 301 duplicado elección de micrófono"
+  },
+  {
+    "source": "/curiosidades/que-necesito-para-empezar-a-grabar-podcast/",
+    "destination": "/guia/equipo-necesario-para-grabar-podcast/",
+    "reason": "Fusión 301 duplicado equipamiento básico de podcast"
+  },
+  {
+    "source": "/curiosidades/que-se-necesita-para-transmitir-un-podcast/",
+    "destination": "/guia/como-empezar-un-podcast-desde-cero/",
+    "reason": "Fusión 301 duplicado crear/empezar podcast"
+  },
+  {
+    "source": "/curiosidades/que-herramientas-utilizar-para-un-podcast/",
+    "destination": "/curiosidades/que-software-se-necesita-para-hacer-un-podcast/",
+    "reason": "Fusión 301 hacia guía software indexada (56 imp.)"
+  },
+  {
+    "source": "/curiosidades/que-requiero-para-grabar-un-podcast/",
+    "destination": "/guia/equipo-necesario-para-grabar-podcast/",
+    "reason": "Fusión 301 duplicado equipamiento básico de podcast"
+  },
+  {
+    "source": "/curiosidades/que-microfonos-son-mejores/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Fusión 301 duplicado elección de micrófono"
+  },
+  {
+    "source": "/resenas/el-mejor-microfono-para-podcast-tonor-usb-condensador-cardioide-para-computadora/",
+    "destination": "/resenas/tonor-tc-777-microfono-usb-podcast/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/resenas/descubre-el-mejor-microfono-para-podcast-fifine-dinamico-xlr-usb-con-luz-rgb/",
+    "destination": "/resenas/fifine-ampligame-am8-dinamico-xlr-usb/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/resenas/el-mejor-microfono-para-podcast-fifine-usb-de-condensador-de-estudio/",
+    "destination": "/resenas/fifine-k669b-microfono-usb-condensador/",
+    "reason": "Fusión 301 de reseña FIFINE condensador duplicada"
+  },
+  {
+    "source": "/resenas/el-mejor-microfono-para-podcast-fifine-usb-con-condensador-de-metal/",
+    "destination": "/resenas/fifine-k669b-microfono-usb-condensador/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/spotify/como-se-gana-dinero-en-spotify/",
+    "destination": "/guia/como-monetizar-podcast-en-spotify/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/spotify/que-podcast-tiene-video-en-spotify/",
+    "destination": "/video-podcast-streaming/como-publicar-video-podcast-en-spotify/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/spotify/cuanto-cuesta-un-podcast-en-spotify/",
+    "destination": "/curiosidades/cuanto-cuesta-hacer-un-podcast-en-spotify/",
+    "reason": "Fusión 301 hacia URL indexada con 77 impresiones en GSC"
+  },
+  {
+    "source": "/guia/que-microfono-comprar-para-grabar-en-casa-con-buena-calidad/",
+    "destination": "/microfonos/como-elegir-microfono-para-podcast/",
+    "reason": "Fusión 301 de canibalización entre guías semilla"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-microfonos-por-que-son-importantes/",
+    "destination": "/accesorios/como-elegir-el-mejor-filtro-antipop-para-tu-setup/",
+    "reason": "Fusión 301 de canibalización entre guías semilla"
+  },
+  {
+    "source": "/trucos/como-configurar-tu-microfono-para-podcasting-en-obs/",
+    "destination": "/configuracion/configuracion-ideal-de-microfono-en-obs-studio-para-grabar-podcasts/",
+    "reason": "Fusión 301 de canibalización entre guías semilla"
+  },
+  {
+    "source": "/guia/microfonos-con-brazo-articulado-ventajas-y-modelos-sugeridos/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 de canibalización entre guías semilla"
+  },
+  {
+    "source": "/accesorios/interfaces-de-audio-para-conectar-tu-microfono-profesional/",
+    "destination": "/interfaces-y-consolas/interfaces-de-audio-para-microfono-xlr-podcast/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/trucos/como-lograr-una-voz-mas-clara-y-profesional-al-grabar/",
+    "destination": "/trucos/locucion-y-tecnica-vocal-para-podcast/",
+    "reason": "Fusión 301 de canibalización entre guías semilla"
+  },
+  {
+    "source": "/accesorios/que-tipo-de-brazo-usar-para-grabar-podcasts-comodamente/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 de canibalización entre guías semilla"
+  },
+  {
+    "source": "/guia/microfonos-con-filtro-antipop-incluido-guia-de-seleccion/",
+    "destination": "/accesorios/como-elegir-el-mejor-filtro-antipop-para-tu-setup/",
+    "reason": "Fusión 301 de canibalización entre guías semilla"
+  },
+  {
+    "source": "/trucos/como-controlar-el-volumen-de-entrada-de-tu-microfono/",
+    "destination": "/configuracion/como-ajustar-la-ganancia-del-microfono-desde-el-panel-de-control/",
+    "reason": "Fusión 301 de canibalización entre guías semilla"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-principiantes-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-principiantes-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-principiantes-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-lograr-mejor-claridad-de-voz-al-grabar-con-microfono-de-condensador/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-principiantes-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-lograr-mejor-claridad-de-voz-al-usar-un-microfono-dinamico/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-principiantes-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-principiantes-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-principiantes-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-lograr-mejor-claridad-de-voz-en-podcast-con-invitados/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-principiantes-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-lograr-mejor-claridad-de-voz-al-grabar-solo-en-casa/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-principiantes-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-lograr-mejor-claridad-de-voz-al-usar-interfaz-de-audio/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/accesorios-imprescindibles-para-mejorar-la-calidad-del-audio/",
+    "destination": "/guia/equipo-necesario-para-grabar-podcast/",
+    "reason": "Fusión 301 de canibalización entre guías semilla"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-profesionales-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-lograr-mejor-claridad-de-voz-usando-software-de-edicion-gratuito/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-profesionales-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-reducir-ruido-al-grabar-como-se-usan-correctamente/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-configurarlo-correctamente-con-microfono-usb/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-profesionales-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-lograr-mejor-claridad-de-voz-cuando-grabas-en-exteriores/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-profesionales-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-lograr-mejor-claridad-de-voz-al-grabar-desde-una-laptop/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-reducir-ruido-al-grabar-ventajas-de-incluirlos-en-tu-setup/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-configurarlo-correctamente-usando-microfono-xlr/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-profesionales-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-ruido-ambiental-al-grabar-con-microfono-de-condensador/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-profesionales-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-reducir-ruido-al-grabar-como-elegir-el-mas-adecuado/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-configurarlo-correctamente-con-microfono-inalambrico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-profesionales-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-profesionales-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-ruido-ambiental-en-grabaciones-desde-el-celular/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-reducir-ruido-al-grabar-cuales-son-los-mas-recomendados/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-reducir-ruido-al-grabar-errores-al-usarlos-y-como-evitarlos/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-configurarlo-correctamente-con-microfono-dinamico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-casa-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-ruido-ambiental-al-grabar-solo-en-casa/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-casa-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-ruido-ambiental-al-usar-interfaz-de-audio/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-reducir-ruido-al-grabar-guia-para-principiantes/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-configurarlo-correctamente-con-microfono-plug-and-play/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-casa-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-casa-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-reducir-ruido-al-grabar-opciones-economicas-y-efectivas/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-casa-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-casa-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-ruido-ambiental-cuando-grabas-en-exteriores/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-reducir-ruido-al-grabar-recomendaciones-por-tipo-de-microfono/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-configurarlo-correctamente-con-interfaz-behringer/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-casa-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-ruido-ambiental-al-grabar-desde-una-laptop/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-casa-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/trucos-para-grabar-en-ambientes-no-tratados-al-grabar-con-microfono-de-condensador/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-reducir-ruido-al-grabar-comparativa-entre-marcas-populares/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-configurarlo-correctamente-con-focusrite-scarlett/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-casa-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/trucos-para-grabar-en-ambientes-no-tratados-al-usar-un-microfono-dinamico/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-reducir-ruido-al-grabar-cuidados-para-alargar-su-vida-util/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/trucos-para-grabar-en-ambientes-no-tratados-en-grabaciones-desde-el-celular/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-estudios-caseros-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-estudios-caseros-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/trucos-para-grabar-en-ambientes-no-tratados-en-podcast-con-invitados/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mejorar-la-calidad-de-grabacion-como-se-usan-correctamente/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-ajustes-hacer-para-mejor-sonido-con-microfono-usb/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-estudios-caseros-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/trucos-para-grabar-en-ambientes-no-tratados-al-grabar-solo-en-casa/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-estudios-caseros-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/trucos-para-grabar-en-ambientes-no-tratados-al-usar-interfaz-de-audio/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mejorar-la-calidad-de-grabacion-ventajas-de-incluirlos-en-tu-setup/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-ajustes-hacer-para-mejor-sonido-usando-microfono-xlr/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-estudios-caseros-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/trucos-para-grabar-en-ambientes-no-tratados-usando-software-de-edicion-gratuito/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mejorar-la-calidad-de-grabacion-como-elegir-el-mas-adecuado/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-ajustes-hacer-para-mejor-sonido-con-microfono-inalambrico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-estudios-caseros-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-estudios-caseros-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/trucos-para-grabar-en-ambientes-no-tratados-cuando-grabas-en-exteriores/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mejorar-la-calidad-de-grabacion-cuales-son-los-mas-recomendados/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-ajustes-hacer-para-mejor-sonido-con-microfono-de-condensador/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-estudios-caseros-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mejorar-la-calidad-de-grabacion-errores-al-usarlos-y-como-evitarlos/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-ajustes-hacer-para-mejor-sonido-con-microfono-dinamico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-entrevistas-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/errores-comunes-de-posicionamiento-al-grabar-con-microfono-de-condensador/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-entrevistas-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/errores-comunes-de-posicionamiento-al-usar-un-microfono-dinamico/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mejorar-la-calidad-de-grabacion-guia-para-principiantes/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-entrevistas-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/errores-comunes-de-posicionamiento-en-grabaciones-desde-el-celular/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-entrevistas-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/errores-comunes-de-posicionamiento-en-podcast-con-invitados/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mejorar-la-calidad-de-grabacion-opciones-economicas-y-efectivas/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-ajustes-hacer-para-mejor-sonido-en-notebooks-sin-tarjeta-externa/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-entrevistas-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-entrevistas-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/errores-comunes-de-posicionamiento-al-grabar-solo-en-casa/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-ajustes-hacer-para-mejor-sonido-con-interfaz-behringer/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-entrevistas-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/errores-comunes-de-posicionamiento-al-usar-interfaz-de-audio/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-entrevistas-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/errores-comunes-de-posicionamiento-usando-software-de-edicion-gratuito/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mejorar-la-calidad-de-grabacion-comparativa-entre-marcas-populares/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-ajustes-hacer-para-mejor-sonido-con-focusrite-scarlett/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-entrevistas-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mejorar-la-calidad-de-grabacion-cuidados-para-alargar-su-vida-util/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-creadores-de-contenido-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-creadores-de-contenido-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/errores-comunes-de-posicionamiento-al-grabar-desde-una-laptop/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-eliminar-sonidos-de-respiracion-como-se-usan-correctamente/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-activar-filtros-de-audio-con-microfono-usb/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-creadores-de-contenido-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-controlar-la-ganancia-del-microfono-al-grabar-con-microfono-de-condensador/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-creadores-de-contenido-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-controlar-la-ganancia-del-microfono-al-usar-un-microfono-dinamico/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-eliminar-sonidos-de-respiracion-ventajas-de-incluirlos-en-tu-setup/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-activar-filtros-de-audio-usando-microfono-xlr/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-creadores-de-contenido-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-creadores-de-contenido-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-controlar-la-ganancia-del-microfono-en-grabaciones-desde-el-celular/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-eliminar-sonidos-de-respiracion-como-elegir-el-mas-adecuado/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-activar-filtros-de-audio-con-microfono-inalambrico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-creadores-de-contenido-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-controlar-la-ganancia-del-microfono-en-podcast-con-invitados/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-creadores-de-contenido-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-controlar-la-ganancia-del-microfono-al-grabar-solo-en-casa/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-eliminar-sonidos-de-respiracion-cuales-son-los-mas-recomendados/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-activar-filtros-de-audio-con-microfono-de-condensador/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-creadores-de-contenido-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-controlar-la-ganancia-del-microfono-al-usar-interfaz-de-audio/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-eliminar-sonidos-de-respiracion-errores-al-usarlos-y-como-evitarlos/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-exteriores-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-controlar-la-ganancia-del-microfono-usando-software-de-edicion-gratuito/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-exteriores-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-eliminar-sonidos-de-respiracion-guia-para-principiantes/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-activar-filtros-de-audio-con-microfono-plug-and-play/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-exteriores-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-controlar-la-ganancia-del-microfono-cuando-grabas-en-exteriores/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-exteriores-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-eliminar-sonidos-de-respiracion-opciones-economicas-y-efectivas/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-activar-filtros-de-audio-en-notebooks-sin-tarjeta-externa/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-controlar-la-ganancia-del-microfono-al-grabar-desde-una-laptop/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-exteriores-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-exteriores-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/tecnicas-para-mejorar-el-tono-de-voz-al-grabar-con-microfono-de-condensador/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-eliminar-sonidos-de-respiracion-recomendaciones-por-tipo-de-microfono/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-activar-filtros-de-audio-con-interfaz-behringer/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-exteriores-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/tecnicas-para-mejorar-el-tono-de-voz-al-usar-un-microfono-dinamico/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-dinamicos-para-grabar-en-exteriores-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-principiantes-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/consejos-para-usar-filtros-antipop-al-grabar-desde-una-laptop/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-enlazar-el-microfono-sin-errores-con-microfono-plug-and-play/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-principiantes-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-ajustar-la-sensibilidad-del-microfono-al-grabar-con-microfono-de-condensador/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-principiantes-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-enlazar-el-microfono-sin-errores-en-notebooks-sin-tarjeta-externa/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-ajustar-la-sensibilidad-del-microfono-al-usar-un-microfono-dinamico/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-principiantes-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-principiantes-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-ajustar-la-sensibilidad-del-microfono-en-grabaciones-desde-el-celular/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-enlazar-el-microfono-sin-errores-con-interfaz-behringer/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-principiantes-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-ajustar-la-sensibilidad-del-microfono-al-usar-interfaz-de-audio/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-profesionales-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-ajustar-la-sensibilidad-del-microfono-usando-software-de-edicion-gratuito/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-profesionales-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mayor-comodidad-al-hablar-como-se-usan-correctamente/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-pasos-para-que-funcione-sin-retardo-con-microfono-usb/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-profesionales-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-ajustar-la-sensibilidad-del-microfono-cuando-grabas-en-exteriores/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mayor-comodidad-al-hablar-ventajas-de-incluirlos-en-tu-setup/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-pasos-para-que-funcione-sin-retardo-usando-microfono-xlr/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/como-ajustar-la-sensibilidad-del-microfono-al-grabar-desde-una-laptop/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-profesionales-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-profesionales-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mayor-comodidad-al-hablar-como-elegir-el-mas-adecuado/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-pasos-para-que-funcione-sin-retardo-con-microfono-inalambrico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-profesionales-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-clipping-de-audio-al-usar-un-microfono-dinamico/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-profesionales-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-clipping-de-audio-en-grabaciones-desde-el-celular/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mayor-comodidad-al-hablar-cuales-son-los-mas-recomendados/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-pasos-para-que-funcione-sin-retardo-con-microfono-de-condensador/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-profesionales-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-clipping-de-audio-en-podcast-con-invitados/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mayor-comodidad-al-hablar-errores-al-usarlos-y-como-evitarlos/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-pasos-para-que-funcione-sin-retardo-con-microfono-dinamico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-casa-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-clipping-de-audio-al-grabar-solo-en-casa/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-casa-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-clipping-de-audio-al-usar-interfaz-de-audio/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mayor-comodidad-al-hablar-guia-para-principiantes/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-pasos-para-que-funcione-sin-retardo-con-microfono-plug-and-play/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-casa-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-clipping-de-audio-usando-software-de-edicion-gratuito/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-casa-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mayor-comodidad-al-hablar-opciones-economicas-y-efectivas/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-pasos-para-que-funcione-sin-retardo-en-notebooks-sin-tarjeta-externa/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-casa-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-casa-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-clipping-de-audio-cuando-grabas-en-exteriores/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mayor-comodidad-al-hablar-recomendaciones-por-tipo-de-microfono/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-pasos-para-que-funcione-sin-retardo-con-interfaz-behringer/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-casa-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/trucos/formas-de-evitar-el-clipping-de-audio-al-grabar-desde-una-laptop/",
+    "destination": "/trucos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-casa-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mayor-comodidad-al-hablar-comparativa-entre-marcas-populares/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-pasos-para-que-funcione-sin-retardo-con-focusrite-scarlett/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-casa-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-mayor-comodidad-al-hablar-cuidados-para-alargar-su-vida-util/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-estudios-caseros-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-estudios-caseros-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-mejorar-la-claridad-de-la-voz-con-microfono-usb/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-estudios-caseros-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-estudios-caseros-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-mejorar-la-claridad-de-la-voz-usando-microfono-xlr/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-estudios-caseros-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-estudios-caseros-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-mejorar-la-claridad-de-la-voz-con-microfono-inalambrico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-estudios-caseros-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-estudios-caseros-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-mejorar-la-claridad-de-la-voz-con-microfono-de-condensador/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-estudios-caseros-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-mejorar-la-claridad-de-la-voz-con-microfono-dinamico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-entrevistas-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-entrevistas-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-mejorar-la-claridad-de-la-voz-con-microfono-plug-and-play/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-entrevistas-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-entrevistas-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-mejorar-la-claridad-de-la-voz-en-notebooks-sin-tarjeta-externa/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-entrevistas-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-entrevistas-cual-ofrece-mayor-claridad-de-voz-2/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-entrevistas-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-mejorar-la-claridad-de-la-voz-con-interfaz-behringer/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-entrevistas-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-entrevistas-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-mejorar-la-claridad-de-la-voz-con-focusrite-scarlett/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-entrevistas-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-creadores-de-contenido-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-creadores-de-contenido-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-tener-mejor-control-del-volumen-como-se-usan-correctamente/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-opciones-de-entrada-seleccionar-con-microfono-usb/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-creadores-de-contenido-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-creadores-de-contenido-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-tener-mejor-control-del-volumen-ventajas-de-incluirlos-en-tu-setup/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-opciones-de-entrada-seleccionar-usando-microfono-xlr/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-creadores-de-contenido-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-creadores-de-contenido-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-tener-mejor-control-del-volumen-como-elegir-el-mas-adecuado/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-opciones-de-entrada-seleccionar-con-microfono-inalambrico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-creadores-de-contenido-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-creadores-de-contenido-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-tener-mejor-control-del-volumen-cuales-son-los-mas-recomendados/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-opciones-de-entrada-seleccionar-con-microfono-de-condensador/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-creadores-de-contenido-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-tener-mejor-control-del-volumen-errores-al-usarlos-y-como-evitarlos/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-opciones-de-entrada-seleccionar-con-microfono-dinamico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-exteriores-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-exteriores-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-tener-mejor-control-del-volumen-guia-para-principiantes/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-opciones-de-entrada-seleccionar-con-microfono-plug-and-play/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-exteriores-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-exteriores-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-tener-mejor-control-del-volumen-opciones-economicas-y-efectivas/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-exteriores-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-exteriores-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-tener-mejor-control-del-volumen-recomendaciones-por-tipo-de-microfono/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-opciones-de-entrada-seleccionar-con-interfaz-behringer/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-exteriores-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-exteriores-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-tener-mejor-control-del-volumen-comparativa-entre-marcas-populares/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-que-opciones-de-entrada-seleccionar-con-focusrite-scarlett/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabar-en-exteriores-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-tener-mejor-control-del-volumen-cuidados-para-alargar-su-vida-util/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-podcast-grupales-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-podcast-grupales-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-facilitar-la-edicion-posterior-como-se-usan-correctamente/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-sincronizarlo-con-video-con-microfono-usb/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-podcast-grupales-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-podcast-grupales-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-facilitar-la-edicion-posterior-ventajas-de-incluirlos-en-tu-setup/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-sincronizarlo-con-video-usando-microfono-xlr/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-podcast-grupales-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-podcast-grupales-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-facilitar-la-edicion-posterior-como-elegir-el-mas-adecuado/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-sincronizarlo-con-video-con-microfono-inalambrico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-podcast-grupales-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-podcast-grupales-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-facilitar-la-edicion-posterior-cuales-son-los-mas-recomendados/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-sincronizarlo-con-video-con-microfono-de-condensador/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-podcast-grupales-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-facilitar-la-edicion-posterior-errores-al-usarlos-y-como-evitarlos/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-sincronizarlo-con-video-con-microfono-dinamico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabacion-individual-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabacion-individual-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-facilitar-la-edicion-posterior-guia-para-principiantes/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-sincronizarlo-con-video-con-microfono-plug-and-play/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabacion-individual-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabacion-individual-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-facilitar-la-edicion-posterior-opciones-economicas-y-efectivas/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-sincronizarlo-con-video-en-notebooks-sin-tarjeta-externa/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabacion-individual-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabacion-individual-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-facilitar-la-edicion-posterior-recomendaciones-por-tipo-de-microfono/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-sincronizarlo-con-video-con-interfaz-behringer/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabacion-individual-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabacion-individual-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-facilitar-la-edicion-posterior-comparativa-entre-marcas-populares/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-sincronizarlo-con-video-con-focusrite-scarlett/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-grabacion-individual-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-facilitar-la-edicion-posterior-cuidados-para-alargar-su-vida-util/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-transmisiones-en-vivo-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-transmisiones-en-vivo-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-lograr-un-audio-mas-limpio-como-se-usan-correctamente/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-evitar-que-se-escuche-bajo-con-microfono-usb/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-transmisiones-en-vivo-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-transmisiones-en-vivo-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-lograr-un-audio-mas-limpio-ventajas-de-incluirlos-en-tu-setup/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-evitar-que-se-escuche-bajo-usando-microfono-xlr/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-transmisiones-en-vivo-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-transmisiones-en-vivo-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-lograr-un-audio-mas-limpio-como-elegir-el-mas-adecuado/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-evitar-que-se-escuche-bajo-con-microfono-inalambrico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-transmisiones-en-vivo-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-transmisiones-en-vivo-mas-faciles-de-configurar/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-lograr-un-audio-mas-limpio-cuales-son-los-mas-recomendados/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-evitar-que-se-escuche-bajo-con-microfono-de-condensador/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-de-condensador-para-transmisiones-en-vivo-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-lograr-un-audio-mas-limpio-errores-al-usarlos-y-como-evitarlos/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-evitar-que-se-escuche-bajo-con-microfono-dinamico/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-principiantes-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-principiantes-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-lograr-un-audio-mas-limpio-guia-para-principiantes/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-evitar-que-se-escuche-bajo-con-microfono-plug-and-play/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-principiantes-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-principiantes-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-lograr-un-audio-mas-limpio-opciones-economicas-y-efectivas/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-evitar-que-se-escuche-bajo-en-notebooks-sin-tarjeta-externa/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-principiantes-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-principiantes-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-lograr-un-audio-mas-limpio-recomendaciones-por-tipo-de-microfono/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-evitar-que-se-escuche-bajo-con-interfaz-behringer/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-principiantes-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-principiantes-mas-faciles-de-configurar/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-lograr-un-audio-mas-limpio-comparativa-entre-marcas-populares/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/configuracion/audacity-como-evitar-que-se-escuche-bajo-con-focusrite-scarlett/",
+    "destination": "/configuracion/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-principiantes-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-principiantes-con-menor-retardo-en-la-senal/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/pop-filters-para-lograr-un-audio-mas-limpio-cuidados-para-alargar-su-vida-util/",
+    "destination": "/accesorios/",
+    "reason": "Poda 301 a Hub: clon combinatorio 2025-2026 sin impresiones en GSC"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-profesionales-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-profesionales-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/soportes-de-brazo-para-reducir-ruido-al-grabar-como-se-usan-correctamente/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 matriz repetitiva soportes de brazo"
+  },
+  {
+    "source": "/configuracion/obs-studio-como-configurarlo-correctamente-con-microfono-usb/",
+    "destination": "/configuracion/configuracion-ideal-de-microfono-en-obs-studio-para-grabar-podcasts/",
+    "reason": "Fusión 301 matriz repetitiva OBS Studio"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-profesionales-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-profesionales-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/soportes-de-brazo-para-reducir-ruido-al-grabar-ventajas-de-incluirlos-en-tu-setup/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 matriz repetitiva soportes de brazo"
+  },
+  {
+    "source": "/configuracion/obs-studio-como-configurarlo-correctamente-usando-microfono-xlr/",
+    "destination": "/configuracion/configuracion-ideal-de-microfono-en-obs-studio-para-grabar-podcasts/",
+    "reason": "Fusión 301 matriz repetitiva OBS Studio"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-profesionales-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-profesionales-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/soportes-de-brazo-para-reducir-ruido-al-grabar-como-elegir-el-mas-adecuado/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 matriz repetitiva soportes de brazo"
+  },
+  {
+    "source": "/configuracion/obs-studio-como-configurarlo-correctamente-con-microfono-inalambrico/",
+    "destination": "/configuracion/configuracion-ideal-de-microfono-en-obs-studio-para-grabar-podcasts/",
+    "reason": "Fusión 301 matriz repetitiva OBS Studio"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-profesionales-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-profesionales-mas-faciles-de-configurar/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/soportes-de-brazo-para-reducir-ruido-al-grabar-cuales-son-los-mas-recomendados/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 matriz repetitiva soportes de brazo"
+  },
+  {
+    "source": "/configuracion/obs-studio-como-configurarlo-correctamente-con-microfono-de-condensador/",
+    "destination": "/configuracion/configuracion-ideal-de-microfono-en-obs-studio-para-grabar-podcasts/",
+    "reason": "Fusión 301 matriz repetitiva OBS Studio"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-profesionales-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-profesionales-con-menor-retardo-en-la-senal/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/soportes-de-brazo-para-reducir-ruido-al-grabar-errores-al-usarlos-y-como-evitarlos/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 matriz repetitiva soportes de brazo"
+  },
+  {
+    "source": "/configuracion/obs-studio-como-configurarlo-correctamente-con-microfono-dinamico/",
+    "destination": "/configuracion/configuracion-ideal-de-microfono-en-obs-studio-para-grabar-podcasts/",
+    "reason": "Fusión 301 matriz repetitiva OBS Studio"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-grabar-en-casa-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-grabar-en-casa-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/soportes-de-brazo-para-reducir-ruido-al-grabar-guia-para-principiantes/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 matriz repetitiva soportes de brazo"
+  },
+  {
+    "source": "/configuracion/obs-studio-como-configurarlo-correctamente-con-microfono-plug-and-play/",
+    "destination": "/configuracion/configuracion-ideal-de-microfono-en-obs-studio-para-grabar-podcasts/",
+    "reason": "Fusión 301 matriz repetitiva OBS Studio"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-grabar-en-casa-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-grabar-en-casa-pros-y-contras-de-cada-tipo/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/soportes-de-brazo-para-reducir-ruido-al-grabar-opciones-economicas-y-efectivas/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 matriz repetitiva soportes de brazo"
+  },
+  {
+    "source": "/configuracion/obs-studio-como-configurarlo-correctamente-en-notebooks-sin-tarjeta-externa/",
+    "destination": "/configuracion/configuracion-ideal-de-microfono-en-obs-studio-para-grabar-podcasts/",
+    "reason": "Fusión 301 matriz repetitiva OBS Studio"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-grabar-en-casa-cual-ofrece-mayor-claridad-de-voz/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-grabar-en-casa-mas-valorados-por-los-usuarios/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/soportes-de-brazo-para-reducir-ruido-al-grabar-recomendaciones-por-tipo-de-microfono/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 matriz repetitiva soportes de brazo"
+  },
+  {
+    "source": "/configuracion/obs-studio-como-configurarlo-correctamente-con-interfaz-behringer/",
+    "destination": "/configuracion/configuracion-ideal-de-microfono-en-obs-studio-para-grabar-podcasts/",
+    "reason": "Fusión 301 matriz repetitiva OBS Studio"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-grabar-en-casa-con-mejor-relacion-calidad-precio/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Slug extenso o categoría débil optimizado con 301 directo (1 salto)"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-grabar-en-casa-mas-faciles-de-configurar/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/soportes-de-brazo-para-reducir-ruido-al-grabar-comparativa-entre-marcas-populares/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 matriz repetitiva soportes de brazo"
+  },
+  {
+    "source": "/configuracion/obs-studio-como-configurarlo-correctamente-con-focusrite-scarlett/",
+    "destination": "/configuracion/configuracion-ideal-de-microfono-en-obs-studio-para-grabar-podcasts/",
+    "reason": "Fusión 301 matriz repetitiva OBS Studio"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-grabar-en-casa-ideales-para-conectar-al-computador/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-grabar-en-casa-con-menor-retardo-en-la-senal/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/soportes-de-brazo-para-reducir-ruido-al-grabar-cuidados-para-alargar-su-vida-util/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 matriz repetitiva soportes de brazo"
+  },
+  {
+    "source": "/configuracion/obs-studio-como-configurarlo-correctamente-en-computadoras-lentas/",
+    "destination": "/configuracion/configuracion-ideal-de-microfono-en-obs-studio-para-grabar-podcasts/",
+    "reason": "Fusión 301 matriz repetitiva OBS Studio"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-estudios-caseros-mejores-opciones-segun-precio/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-estudios-caseros-comparativa-de-calidad-de-sonido/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  },
+  {
+    "source": "/accesorios/soportes-de-brazo-para-mejorar-la-calidad-de-grabacion-como-se-usan-correctamente/",
+    "destination": "/accesorios/soportes-articulados-para-microfonos-de-escritorio-guia-completa/",
+    "reason": "Fusión 301 matriz repetitiva soportes de brazo"
+  },
+  {
+    "source": "/configuracion/obs-studio-que-ajustes-hacer-para-mejor-sonido-con-microfono-usb/",
+    "destination": "/configuracion/configuracion-ideal-de-microfono-en-obs-studio-para-grabar-podcasts/",
+    "reason": "Fusión 301 matriz repetitiva OBS Studio"
+  },
+  {
+    "source": "/guia/microfonos-lavalier-para-estudios-caseros-modelos-mas-recomendados-por-expertos/",
+    "destination": "/microfonos/mejores-microfonos-lavalier-solapa-podcast/",
+    "reason": "Fusión 301 matriz repetitiva micrófonos lavalier"
+  }
+]

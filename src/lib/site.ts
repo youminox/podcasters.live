@@ -1,0 +1,11 @@
+export const SITE_NAME = "Podcasters.live";
+export const SITE_TAGLINE = "Ingeniería de Audio, Micrófonos y Estudios de Podcasting";
+export const SITE_URL = "https://podcasters.live";
+export const SITE_EMAIL = "info@charlielingan.com";
+export const SITE_OWNER = "CARLOS LINGAN BORJA";
+export const SITE_CITY = "Lima, Perú";
+export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
+export const AMAZON_TAG_US = "charlielingan-20";
+export const AMAZON_TAG_ES = "charlielingan-21";
+export const PER_PAGE = 28;
+export const LAUNCH_DATE = "2026-12-12";
