@@ -266,6 +266,10 @@
   }
 }
 
+ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .marquee-track,
   .shine::after {

@@ -6,7 +6,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import ArticleCard from "@/components/ArticleCard";
 import Pagination from "@/components/Pagination";
 import { getCategory, getCategoryPageItems } from "@/lib/content";
-import { SITE_URL } from "@/lib/site";
+import { CATEGORY_OG_IMAGES, DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
 
@@ -19,10 +19,28 @@ export async function generateMetadata({
   const cat = getCategory(categoria);
   const num = parseInt(page, 10);
   if (!cat || Number.isNaN(num) || num < 2) return {};
+  const ogImg = `${SITE_URL}${CATEGORY_OG_IMAGES[cat.slug] || DEFAULT_OG_IMAGE}`;
+  const title = `${cat.name} — Página ${num}`;
+  const description = `${cat.intro} Página ${num} del archivo técnico.`;
   return {
-    title: `${cat.name} — Página ${num}`,
-    description: `${cat.intro} Página ${num} del archivo técnico.`,
+    title,
+    description,
     alternates: { canonical: `${SITE_URL}/${cat.slug}/pagina/${num}/` },
+    openGraph: {
+      type: "website",
+      locale: "es_ES",
+      siteName: SITE_NAME,
+      title: `${title} | ${SITE_NAME}`,
+      description,
+      url: `${SITE_URL}/${cat.slug}/pagina/${num}/`,
+      images: [{ url: ogImg, width: 1200, height: 675, alt: cat.name }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} | ${SITE_NAME}`,
+      description,
+      images: [ogImg],
+    },
   };
 }
 

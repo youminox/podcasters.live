@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import ReadingProgress from "@/components/ReadingProgress";
 import Breadcrumbs, { JsonLd } from "@/components/Breadcrumbs";
 import AmazonAffiliateBox from "@/components/AmazonAffiliateBox";
+import AdSlot from "@/components/AdSlot";
 import ArticleCard from "@/components/ArticleCard";
 import OpenChatButton from "@/components/OpenChatButton";
 
@@ -244,6 +245,9 @@ export default function ArticleLayout({
             </section>
           )}
 
+          {/* High-viewability In-Article AdSense Slot 1 (real numeric slot 5970091293, lazy-pushed) */}
+          <AdSlot variant="in-article" className="my-6" />
+
           {/* Main Rich HTML Body */}
           <div
             className="article-prose"
@@ -276,6 +280,9 @@ export default function ArticleLayout({
             </div>
             <OpenChatButton label="Preguntar al Asesor IA" className="btn btn-amber shine shrink-0 text-sm" />
           </div>
+
+          {/* High-viewability In-Article AdSense Slot 2 (separated from Amazon cards by Advisor CTA) */}
+          <AdSlot variant="in-article" className="my-6" />
 
           {/* Expandable FAQs */}
           {article.faqs && article.faqs.length > 0 && (

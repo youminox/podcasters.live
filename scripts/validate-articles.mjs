@@ -84,9 +84,21 @@ for (const entry of index) {
   if (seenKeywords.has(kwKey)) errors.push(`Duplicate primaryKeyword (${doc.path}): ${doc.primaryKeyword}`);
   seenKeywords.add(kwKey);
 
-  // Title hygiene
-  if (/\b2023\b/.test(doc.title) || /\b2023\b/.test(doc.seoTitle)) {
+  // Title hygiene & complete-word metadata validation
+  const seoTitleVal = (doc.seoTitle || "").trim();
+  const metaDescVal = (doc.metaDescription || "").trim();
+
+  if (/\b2023\b/.test(doc.title) || /\b2023\b/.test(seoTitleVal)) {
     errors.push(`Expired year 2023 in title: ${doc.path}`);
+  }
+  if (seoTitleVal.includes(" | ") || seoTitleVal.length < 20 || seoTitleVal.length > 64) {
+    errors.push(`Invalid seoTitle format/length (${seoTitleVal.length}ch): "${seoTitleVal}" on ${doc.path}`);
+  }
+  if (/[,;:\-\s]$/.test(seoTitleVal) || /\s(de|del|para|en|con|por|a|al|y|o|un|una|el|la|los|las|tu|su|sin|sobre)\??$/i.test(seoTitleVal)) {
+    errors.push(`Dangling ending in seoTitle: "${seoTitleVal}" on ${doc.path}`);
+  }
+  if (metaDescVal.length < 100 || metaDescVal.length > 158 || !/[.!?]$/.test(metaDescVal)) {
+    errors.push(`Invalid metaDescription (${metaDescVal.length}ch): "${metaDescVal}" on ${doc.path}`);
   }
   if (/★|⭐/.test(doc.html || "")) {
     errors.push(`Fake star symbol found in HTML: ${doc.path}`);

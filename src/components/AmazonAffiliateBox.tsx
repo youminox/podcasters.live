@@ -12,10 +12,12 @@ export default function AmazonAffiliateBox({
   products,
   heading = "Equipamiento recomendado en Amazon",
   compact = false,
+  columns,
 }: {
   products: ArticleProduct[];
   heading?: string;
   compact?: boolean;
+  columns?: 1 | 2 | 3;
 }) {
   const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
@@ -24,6 +26,17 @@ export default function AmazonAffiliateBox({
   }, []);
 
   if (!products || products.length === 0) return null;
+
+  const gridColsClass =
+    columns === 3
+      ? "grid-cols-1 md:grid-cols-3"
+      : columns === 2
+      ? "grid-cols-1 md:grid-cols-2"
+      : columns === 1
+      ? "grid-cols-1"
+      : compact
+      ? "grid-cols-1 md:grid-cols-2"
+      : "grid-cols-1";
 
   return (
     <section className="my-8 rounded-2xl border border-amber-200/80 bg-gradient-to-br from-amber-50/70 via-white to-slate-50 p-5 sm:p-6 shadow-sm">
@@ -56,7 +69,7 @@ export default function AmazonAffiliateBox({
         </div>
       </div>
 
-      <div className={`grid gap-4 ${compact ? "grid-cols-1 md:grid-cols-2" : "grid-cols-1"}`}>
+      <div className={`grid gap-4 ${gridColsClass}`}>
         {products.map((prod, idx) => {
           const href = buildAmazonUrl(prod, region);
           return (

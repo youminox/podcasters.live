@@ -575,6 +575,57 @@ const INFO_HEADINGS = [
   ],
 ];
 
+const DANGLING_ES_WORDS = new Set([
+  "de", "del", "para", "en", "con", "por", "a", "al",
+  "y", "e", "o", "u", "un", "una", "unos", "unas",
+  "el", "la", "los", "las", "lo", "tu", "tus", "su", "sus",
+  "mi", "mis", "que", "qué", "como", "cómo", "sin", "sobre", "entre", "vs",
+]);
+
+function smartTruncateWordTitle(raw, maxLen = 58) {
+  let s = String(raw || "").replace(/\s*\|\s*[^|]*$/g, "").replace(/\s+/g, " ").trim();
+  const openedQ = s.startsWith("¿");
+  if (s.length > maxLen) {
+    const lim = openedQ ? maxLen - 1 : maxLen;
+    s = s.slice(0, lim);
+    const sp = s.lastIndexOf(" ");
+    if (sp > 20) s = s.slice(0, sp);
+  }
+  s = s.replace(/[,;:\-–—·/(¿¡]+$/g, "").trim();
+  let changed = true;
+  while (changed) {
+    changed = false;
+    const parts = s.split(/\s+/);
+    if (parts.length <= 2) break;
+    const last = parts[parts.length - 1].toLowerCase().replace(/[.,;:\-–—·/()?!]+$/g, "");
+    if (DANGLING_ES_WORDS.has(last)) {
+      parts.pop();
+      s = parts.join(" ").replace(/[,;:\-–—·/(¿¡]+$/g, "").trim();
+      changed = true;
+    }
+  }
+  if (openedQ && !s.endsWith("?")) s += "?";
+  return s;
+}
+
+function smartFitDesc(candidates, maxLen = 156) {
+  for (const c of candidates) {
+    const clean = c.replace(/\s+/g, " ").trim();
+    if (clean.length >= 105 && clean.length <= maxLen && /[.!?]$/.test(clean)) return clean;
+  }
+  let base = candidates[candidates.length - 1].replace(/\s+/g, " ").trim();
+  if (base.length > maxLen) {
+    base = base.slice(0, maxLen - 1);
+    const sp = base.lastIndexOf(" ");
+    if (sp > 80) base = base.slice(0, sp);
+    base = base.replace(/[,;:\-–—·/(]+$/g, "").trim();
+    const parts = base.split(/\s+/);
+    while (parts.length > 3 && DANGLING_ES_WORDS.has(parts[parts.length - 1].toLowerCase())) parts.pop();
+    base = parts.join(" ").replace(/[.!?]+$/g, "").trim() + ".";
+  }
+  return base;
+}
+
 function slugId(s) {
   return s
     .toLowerCase()
@@ -652,11 +703,19 @@ ${productBlocks}
   const plain = `${quickAnswer} ${html.replace(/<[^>]+>/g, " ")}`.replace(/\s+/g, " ").trim();
   const words = plain.split(" ").length;
 
-  let seoTitle = item.suggestedTitle;
-  if (seoTitle.length > 62) {
-    seoTitle = `${kwCap.slice(0, 48)} | Comparativa`.slice(0, 60);
-  }
-  const metaDescription = `Comparativa técnica sobre ${kw}: analizamos ${products[0].name}, ${products[1].name} y más con specs reales, pros, contras y guía de compra.`.slice(0, 155);
+  const seoTitle =
+    item.suggestedTitle.length <= 58
+      ? smartTruncateWordTitle(item.suggestedTitle, 58)
+      : kwCap.length <= 58
+      ? smartTruncateWordTitle(kwCap, 58)
+      : smartTruncateWordTitle(item.suggestedTitle, 58);
+
+  const metaDescription = smartFitDesc([
+    `Comparativa de ${kw}: analizamos ${products[0].name} y ${products[1].name} con ganancia real en dB, pros, contras y guía de compra.`,
+    `Guía de compra sobre ${kw}: comparamos ${products[0].name} y ${products[1].name} con especificaciones reales, pros y precios.`,
+    `Análisis técnico de ${kw}: comparativa de ${products[0].name}, especificaciones acústicas reales y guía de compra.`,
+    `Comparativa técnica de ${kw}: modelos recomendados, especificaciones en dB, pros, contras y precios.`,
+  ]);
 
   const faqs = [
     {
@@ -746,11 +805,18 @@ function generateInformationalArticle(item, products, links) {
   const plain = `${quickAnswer} ${html.replace(/<[^>]+>/g, " ")}`.replace(/\s+/g, " ").trim();
   const words = plain.split(" ").length;
 
-  let seoTitle = item.suggestedTitle;
-  if (seoTitle.length > 62) {
-    seoTitle = `${kwCap.slice(0, 49)} | Guía Audio`.slice(0, 60);
-  }
-  const metaDescription = `Aprende ${kw} con parámetros reales de ingeniería de audio: ajustes paso a paso, tabla técnica (-16 LUFS, dBFS) y errores a evitar.`.slice(0, 155);
+  const seoTitle =
+    item.suggestedTitle.length <= 58
+      ? smartTruncateWordTitle(item.suggestedTitle, 58)
+      : kwCap.length <= 58
+      ? smartTruncateWordTitle(kwCap, 58)
+      : smartTruncateWordTitle(item.suggestedTitle, 58);
+
+  const metaDescription = smartFitDesc([
+    `Guía técnica sobre ${kw}: parámetros reales en dBFS y -16 LUFS, tabla acústica paso a paso y errores a evitar.`,
+    `Aprende ${kw} paso a paso con parámetros reales de ingeniería de audio, tabla técnica y ajustes de estudio.`,
+    `Tutorial práctico sobre ${kw}: configuración paso a paso, niveles recomendados y tabla técnica de audio.`,
+  ]);
 
   const faqs = [
     {

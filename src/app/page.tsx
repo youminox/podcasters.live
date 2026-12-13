@@ -15,15 +15,34 @@ import {
   getPublishedArticles,
   getPublishedByCategory,
 } from "@/lib/content";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const revalidate = 86400;
 
+const HOME_TITLE = `${SITE_NAME} — Mejores Micrófonos para Podcast, Interfaces y Estudios`;
+const HOME_DESC =
+  "Guías técnicas y comparativas reales de micrófonos dinámicos y de condensador XLR/USB-C, interfaces de audio, consolas Rodecaster, acústica y video podcast.";
+const HOME_OG_IMAGE = `${SITE_URL}${DEFAULT_OG_IMAGE}`;
+
 export const metadata: Metadata = {
-  title: `${SITE_NAME} — Mejores Micrófonos para Podcast, Interfaces y Estudios`,
-  description:
-    "Guías técnicas y comparativas reales de micrófonos dinámicos y de condensador XLR/USB-C, interfaces de audio, consolas Rodecaster, acústica y video podcast.",
+  title: { absolute: HOME_TITLE },
+  description: HOME_DESC,
   alternates: { canonical: `${SITE_URL}/` },
+  openGraph: {
+    type: "website",
+    locale: "es_ES",
+    url: `${SITE_URL}/`,
+    siteName: SITE_NAME,
+    title: HOME_TITLE,
+    description: HOME_DESC,
+    images: [{ url: HOME_OG_IMAGE, width: 1200, height: 675, alt: HOME_TITLE }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: HOME_TITLE,
+    description: HOME_DESC,
+    images: [HOME_OG_IMAGE],
+  },
 };
 
 const MARQUEE_1 = [
@@ -70,13 +89,14 @@ const HOME_FAQS = [
 export default function HomePage() {
   const categories = getCategories();
   const published = getPublishedArticles();
-  const visualGuides = getFeaturedVisualArticles();
+  const allVisualGuides = getFeaturedVisualArticles();
+  const featuredVisuals = allVisualGuides.slice(0, 8);
   const catMap = new Map(categories.map((c) => [c.slug, c.name]));
 
   // Latest active guides (mixing high-value WP boosted + Day-1 new articles)
   const latest = published
-    .filter((a) => !visualGuides.some((v) => v.path === a.path))
-    .slice(0, 12);
+    .filter((a) => !featuredVisuals.some((v) => v.path === a.path))
+    .slice(0, 9);
 
   return (
     <>
@@ -112,7 +132,7 @@ export default function HomePage() {
       />
 
       <main>
-        <Hero activeCount={published.length} visualCount={visualGuides.length} />
+        <Hero activeCount={published.length} visualCount={allVisualGuides.length} />
 
         {/* Dual acoustic standards marquee (prunex1.com effect at 60fps) */}
         <div className="border-b border-slate-200 bg-white py-4 space-y-2.5 overflow-hidden">
@@ -144,7 +164,7 @@ export default function HomePage() {
         </div>
 
         {/* MANDATORY HOME VISUAL GALLERY: strictly verified generated .webp photos (< 100 KB) */}
-        {visualGuides.length > 0 && (
+        {featuredVisuals.length > 0 && (
           <section id="galeria-destacada" className="py-14 bg-white">
             <div className="wrap">
               <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
@@ -154,20 +174,20 @@ export default function HomePage() {
                     Comparativas Insignia de Equipamiento de Estudio
                   </SplitHeading>
                   <p className="text-slate-600">
-                    Las {visualGuides.length} guías de compra esenciales con tablas técnicas,
-                    mediciones de ganancia y alternativas verificadas en Amazon España y USA.
+                    Selección destacada de nuestras {allVisualGuides.length} guías visuales de compra
+                    con tablas técnicas, mediciones de ganancia y alternativas verificadas en Amazon España y USA.
                   </p>
                 </div>
                 <Link
                   href="/microfonos/"
                   className="text-sm font-extrabold text-amber-700 hover:text-slate-950 shrink-0"
                 >
-                  Ver todas las comparativas →
+                  Ver las {allVisualGuides.length} comparativas con análisis →
                 </Link>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                {visualGuides.map((art) => (
+                {featuredVisuals.map((art) => (
                   <ArticleCard
                     key={art.path}
                     article={art}
