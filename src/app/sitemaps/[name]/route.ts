@@ -35,6 +35,7 @@ export async function GET(
       { loc: `${SITE_URL}/`, lastmod: nowIso, priority: "1.0" },
       ...cats.map((c) => ({ loc: `${SITE_URL}/${c.slug}/`, lastmod: nowIso, priority: "0.9" })),
       ...paginatedHubUrls,
+      { loc: `${SITE_URL}/carlos-eden-lingan-borja/`, lastmod: nowIso, priority: "0.7" },
       { loc: `${SITE_URL}/sobre-nosotros/`, lastmod: nowIso, priority: "0.6" },
       { loc: `${SITE_URL}/contacto/`, lastmod: nowIso, priority: "0.5" },
       { loc: `${SITE_URL}/aviso-afiliados-amazon/`, lastmod: nowIso, priority: "0.4" },

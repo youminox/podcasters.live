@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SITE_CITY, SITE_EMAIL, SITE_NAME, SITE_OWNER } from "@/lib/site";
+import { SITE_CITY, SITE_EMAIL, SITE_NAME } from "@/lib/site";
 
 const SILO_LINKS = [
   { href: "/microfonos/", label: "Micrófonos para Podcast" },
@@ -15,6 +15,7 @@ const SILO_LINKS = [
 ];
 
 const LEGAL_LINKS = [
+  { href: "/carlos-eden-lingan-borja/", label: "Titular del Sitio" },
   { href: "/sobre-nosotros/", label: "Sobre Nosotros y Metodología" },
   { href: "/contacto/", label: "Contacto" },
   { href: "/aviso-afiliados-amazon/", label: "Aviso de Afiliados de Amazon" },
@@ -79,7 +80,14 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="wrap py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
           <p>
-            © {new Date().getFullYear()} {SITE_NAME} — Titular: {SITE_OWNER} ({SITE_CITY}) ·{" "}
+            © {new Date().getFullYear()} {SITE_NAME} — Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-amber-400/60 underline-offset-2 hover:text-amber-300"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . ({SITE_CITY}) ·{" "}
             <a href={`mailto:${SITE_EMAIL}`} className="underline hover:text-amber-300">
               {SITE_EMAIL}
             </a>
