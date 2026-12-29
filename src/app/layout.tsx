@@ -15,6 +15,7 @@ import {
 } from "@/lib/adsense-recovery";
 import ClientEffects from "@/components/ClientEffects";
 import ChatWidgetLoader from "@/components/ChatWidgetLoader";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -100,6 +101,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <ClientEffects />
         <ChatWidgetLoader />
+              <AmazonClickTracker />
       </body>
     </html>
   );
