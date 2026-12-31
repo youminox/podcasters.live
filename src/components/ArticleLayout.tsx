@@ -264,6 +264,7 @@ export default function ArticleLayout({
                   : "Equipamiento de audio relacionado en Amazon"
               }
               compact={article.type === "informational"}
+              variant={article.type === "transactional" ? "verdict" : "default"}
             />
           )}
 

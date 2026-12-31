@@ -9,6 +9,9 @@ import { JsonLd } from "@/components/Breadcrumbs";
 import Hero from "@/components/home/Hero";
 import PodcastSetupConfigurator from "@/components/home/PodcastSetupConfigurator";
 import SignalChainOrbit from "@/components/home/SignalChainOrbit";
+import AmazonAffiliateBox from "@/components/AmazonAffiliateBox";
+import { DEFAULT_PODCAST_CATALOG } from "@/lib/amazon";
+import type { ArticleProduct } from "@/lib/content";
 import {
   getCategories,
   getFeaturedVisualArticles,
@@ -85,6 +88,21 @@ const HOME_FAQS = [
     a: "Exporta el máster estéreo a -16 LUFS integrados (o -19 LUFS en pista mono) con techo True Peak de -1.0 dBTP para Spotify y Apple Podcasts. Para episodios en formato video podcast en YouTube, apunta a -14 LUFS integrados.",
   },
 ];
+
+const HOME_SHOWCASE_PRODUCTS: ArticleProduct[] = [
+  DEFAULT_PODCAST_CATALOG.SHURE_MV7_PLUS,
+  DEFAULT_PODCAST_CATALOG.RODE_PODMIC_USB,
+  DEFAULT_PODCAST_CATALOG.SCARLETT_2I2_GEN4,
+].map((item) => ({
+  name: item.title,
+  badge: item.badge,
+  summary: item.subtitle,
+  idealFor: item.features[0],
+  queryES: item.queryES,
+  queryUS: item.queryUS,
+  asinES: item.asinES,
+  asinUS: item.asinUS,
+}));
 
 export default function HomePage() {
   const categories = getCategories();
@@ -202,6 +220,19 @@ export default function HomePage() {
 
         {/* Interactive Podcast Studio Configurator */}
         <PodcastSetupConfigurator />
+
+        {/* Live Amazon ES Showcase — Top 3 Studio Gear Picks */}
+        <section className="py-8 bg-white">
+          <div className="wrap">
+            <AmazonAffiliateBox
+              variant="showcase"
+              columns={3}
+              compact={true}
+              heading="Top 3 Equipos de Podcast Estrella en Amazon"
+              products={HOME_SHOWCASE_PRODUCTS}
+            />
+          </div>
+        </section>
 
         {/* Interactive 6-Node Signal Chain Orbit */}
         <SignalChainOrbit />
